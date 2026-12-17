@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://r3ta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6b46c1?style=for-the-badge&logoColor=white" alt="Portfolio"></a>
+  <a href="https://r3ta.xyz"><img src="https://img.shields.io/badge/Portfolio-6b46c1?style=for-the-badge&logoColor=white" alt="Portfolio"></a>
   <a href="https://x.com/RitaCryptoTips"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
   <a href="https://medium.com/@ritapossible"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="https://dev.to/ritapossible"><img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV.to"></a>
@@ -29,7 +29,7 @@
 
 ### 🚀 Selected work
 
-Six builds I'm proudest of. The other 23 are on my portfolio at **[r3ta.vercel.app](https://r3ta.vercel.app)**.
+Six builds I'm proudest of. The other 23 are on my portfolio at **[r3ta.xyz](https://r3ta.xyz)**.
 
 | Project | What it does | Chain |
 |---|---|---|
@@ -98,7 +98,7 @@ Six builds I'm proudest of. The other 23 are on my portfolio at **[r3ta.vercel.a
 I'm always up for a good hackathon, an open-source issue, or a conversation about
 where AI and blockchains actually meet — beyond the buzzwords.
 
-- 🌐 **Portfolio:** [r3ta.vercel.app](https://r3ta.vercel.app)
+- 🌐 **Portfolio:** [r3ta.xyz](https://r3ta.xyz)
 - 🐦 **X:** [@RitaCryptoTips](https://x.com/RitaCryptoTips)
 - ✍️ **Writing:** [Medium](https://medium.com/@ritapossible) · [DEV](https://dev.to/ritapossible)
 - 💼 **Open to:** software engineering roles, open-source collaboration, DevRel, and web3 engineering
