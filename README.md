@@ -35,8 +35,8 @@ Six builds I'm proudest of. The other 23 are on my portfolio at **[r3ta.xyz](htt
 |---|---|---|
 | [**CarePurse**](https://github.com/Ritapossible/CarePurse) | 🏆 1st place, Stallion EmpowerHer. A daughter abroad funds a purse, and an agent buys Mama's electricity, airtime or data inside the limits she set. [Live](https://care-purse.vercel.app) | Stellar |
 | [**ConstantUnits**](https://github.com/Ritapossible/Constant) | Set it once, never run out: data, airtime, electricity and cable TV paid automatically from money set aside. [Live](https://constantunits.xyz) | Stellar |
-| [**PayLine**](https://github.com/Ritapossible/PayLine) | Pay any Nigerian bank account in naira from USDC, with every payout's rate printed against the CBN official rate. In progress. | Stellar |
-| [**Tare**](https://github.com/Ritapossible/Tare) | Independent verification for AI agents that pay for data: it checks the offer, pays, then counts what actually arrived. [Live](https://tare-agent.vercel.app) | Kite |
+| [**PayLine**](https://github.com/Ritapossible/PayLine) | Pay any Nigerian bank account in naira from USDC, with every payout's rate printed against the CBN official rate. Built for Stellar Hacks: Full Orbit, live on Stellar testnet (bank payouts run on Nomba's sandbox). [Live](https://payline.r3ta.xyz) · [Demo](https://payline.r3ta.xyz/demo) | Stellar |
+| [**Tare**](https://github.com/Ritapossible/Tare) | 🏆 Winner, SERV Hackathon 02 Expansion Round. Independent verification for AI agents that pay for data: it checks the offer, pays, then counts what actually arrived. [Live](https://tare-agent.vercel.app) | Kite |
 | [**AdversarialEval**](https://github.com/Ritapossible/AdversarialEval) | Checks paid AI answers against public sources before anyone acts on them. Built on Telegraph, with use cases run on Base and Monad. [Live](https://adversarialeval.vercel.app) | Telegraph |
 | [**Hushmark**](https://github.com/Ritapossible/Hushmark) | A GitHub check that stops hidden instructions aimed at AI agents from being merged, reviewed inside a NEAR AI TEE. [Live](https://tryhushmark.vercel.app) | NEAR |
 
